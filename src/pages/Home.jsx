@@ -6,7 +6,7 @@ import { ArrowRight, FileText, Github, Linkedin } from "lucide-react";
 const PROFILE = {
   name: "Prajwal S Shetty",
   roles: ["FullStack Developer", "Backend Enthusiast", "Problem Solver"],
-  resumeUrl: "#",
+  resumeUrl: "PrajwalShetty.pdf",
   githubUrl: "https://github.com/Prajwal-Shetty1",
   linkedinUrl: "https://www.linkedin.com/in/prajwal-sshetty/",
   stack: ["Python", "Node JS", "MySQL", "React", "Git", "AWS"],

@@ -15,7 +15,7 @@ const NAV_LINKS = [
 const PROFILE = {
   name: "Prajwal S Shetty",
   role: "FullStack Developer",
-  resumeUrl: "#",
+  resumeUrl: "/PrajwalShetty.pdf",
   githubUrl: "https://github.com/Prajwal-Shetty1",
   linkedinUrl: "https://www.linkedin.com/in/prajwal-sshetty/",
 };
